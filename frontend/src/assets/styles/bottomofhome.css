@@ -1,0 +1,27 @@
+.container2{
+height:50px;
+position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(53, 50, 50);
+  z-index: 1500;
+}
+.bottom-icons{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+}
+.bottom-icons img{
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  
+
+}
+.bottom-icons h4{
+  font-size: 1.8rem;
+  color: azure;
+  font-weight: 200;
+}

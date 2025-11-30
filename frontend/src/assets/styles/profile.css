@@ -1,0 +1,169 @@
+.container3{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    padding: 15px;
+    gap: 15px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.9rem;
+}
+
+.one{
+    display: flex;
+    gap: 10px;
+}
+
+.two{
+    display: flex;
+    gap: 20px;
+}
+
+.nav h4{
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+
+.t2{
+    display: flex;
+}
+
+.texts{
+    display: flex;
+    gap: 40px;
+}
+
+.t2 img{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.n{
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.buttons{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+
+.buttons #ic{
+    width: 40px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.buttons #ic i{
+    font-size: 20px;
+}
+
+.buttons button{
+    color: black;
+    padding: 5px;
+    text-align: center;
+    background-color: rgb(200, 192, 192);
+    width: 150px;
+    border: none;
+}
+
+.t4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.highlights {
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.highlights i {
+    font-size: 38px;
+}
+
+.t4 h5{
+    margin-top: 8px; 
+}
+
+.t5 i{
+    font-size: 25px;
+    color: grey;
+    font-weight: 200;
+}
+
+.grey-line {
+    border: none;
+    border-top: 1px solid rgb(133, 128, 128);
+    opacity: 0.5;
+    margin: 10px 0;
+}
+
+
+.profile-post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 5px;
+}
+
+.profile-post-grid img,
+.profile-post-grid video {
+  width: 100%;
+  border-radius: 5px;
+  display: block;
+}
+
+.profile-post-grid video {
+  height: 250px; 
+  object-fit: cover;
+  border-radius: 5px;
+  display: block;
+}
+
+.profile-post-grid .caption {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.profile-menu {
+  position: absolute;
+  top: 50px; 
+  right: 10px;
+  background-color: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 5px;
+  padding: 10px;
+  z-index: 1000;
+}
+
+.profile-menu button {
+  background: none;
+  border: none;
+  padding: 8px 12px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.profile-menu button:hover {
+  background-color: #f0f0f0;
+}

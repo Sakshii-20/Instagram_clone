@@ -1,0 +1,129 @@
+
+.fallback-story-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: #e1e1e1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fallback-story-icon i {
+  font-size: 32px;
+  color: #888;
+}
+
+
+.p1 {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+}
+
+.logo-text {
+  font-family: "Lobster", cursive;
+  font-size: 30px;
+  color: #262626;
+}
+
+.icons {
+  display: flex;
+  font-size: 26px;
+  gap: 15px;
+}
+
+
+.stories {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 12px 15px;
+  scrollbar-width: none;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+
+.stories::-webkit-scrollbar {
+  display: none;
+}
+
+
+.story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70px;
+  flex-shrink: 0;
+}
+
+
+.story-ring {
+  position: relative;      
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  padding: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.story-ring img,
+.story-ring .fallback-story-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.story h4 {
+  font-size: 0.75rem;
+  margin-top: 6px;
+  text-align: center;
+  width: 70px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.add-icon {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 22px;
+  height: 22px;
+  background-color: #0095f6;
+  color: white;
+  border-radius: 50%;
+  border: 2px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 20; 
+  transition: all 0.2s ease;
+}
+
+
+@media (min-width: 768px) {
+  .stories {
+    max-width: 700px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .stories {
+    max-width: 900px;
+  }
+}

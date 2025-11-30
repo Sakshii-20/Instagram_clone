@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    background-color: #fafafa;
+    color: #262626;
+}
+
+.container {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fafafa;
+}
+
+.box {
+    width: 350px;
+    max-width: 90%;
+    padding: 40px 40px 20px;
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.image {
+    padding: 22px 40px 12px;
+    text-align: center;
+}
+
+.logo-text {
+    font-family: 'Lobster', cursive;
+    font-size: 36px;
+    font-weight: 100;
+    text-align: center;
+    color: #262626;
+}
+
+form {
+    margin-bottom: 10px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+input {
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    background-color: #fafafa;
+    font-size: 14px;
+    text-align: left;
+}
+
+input::placeholder {
+    color: #8e8e8e;
+}
+
+#signin-btn {
+    background-color: #0095f6;
+    color: #ffffff;
+    height: 30px;
+    border-radius: 4px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background-color: #0077cc;
+}
+
+
+@media (max-width: 768px) {
+    .box {
+        width: 90%;
+        padding: 20px 20px 10px;
+    }
+    
+    .image {
+        padding: 12px 20px 6px;
+    }
+    
+    .logo-text {
+        font-size: 28px;
+    }
+    
+    input {
+        height: 32px;
+        font-size: 16px;
+    }
+    
+    button {
+        height: 28px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .box {
+        width: 95%;
+        padding: 15px 15px 8px;
+    }
+    
+    .image {
+        padding: 8px 15px 4px;
+    }
+    
+    .logo-text {
+        font-size: 24px;
+    }
+    
+    form {
+        gap: 4px;
+    }
+    
+    input {
+        height: 30px;
+    }
+    
+    button {
+        height: 26px;
+        margin-top: 6px;
+    }
+}
+
+.signup-link {
+    text-align: center;
+    font-size: 14px;
+    color: #8e8e8e;
+    margin-top: 20px;
+}
+
+.signup-link a {
+    color: #0095f6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+    .signup-link {
+        font-size: 13px;
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .signup-link {
+        font-size: 12px;
+        margin-top: 10px;
+    }
+}
